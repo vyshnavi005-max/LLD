@@ -1,0 +1,11 @@
+User class
+split
+split types  splitStrategy->(pure virtual function)// strategy pattern
+expense
+expensemanger-> balance sheet
+
+
+
+so,expense lo we say who paid,who involved , and also splitvalues,split chesi we return amounts;
+
+expensemanger lo we add expense and remove expense with help of this
